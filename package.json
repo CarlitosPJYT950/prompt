@@ -4,9 +4,11 @@
   "description": "",
   "main": "index.js",
   "devDependencies": {},
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
+  "workspaces" : [
+    "bin/",
+    "node_modules/",
+  ],
+  "scripts": {"test": "echo \"Error: no test specified\" && exit 1"},
   "repository": {
     "type": "git",
     "url": "git+https://github.com/CarlitosPJYT950/prompt.git"
@@ -15,8 +17,6 @@
   "author": "",
   "license": "ISC",
   "type": "commonjs",
-  "bugs": {
-    "url": "https://github.com/CarlitosPJYT950/prompt/issues"
-  },
+  "bugs": {"url": "https://github.com/CarlitosPJYT950/prompt/issues"},
   "homepage": "https://github.com/CarlitosPJYT950/prompt#readme"
 }
