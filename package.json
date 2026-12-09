@@ -3,7 +3,11 @@
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
-  "devDependencies": {},
+  "devDependencies": {
+	  "bootstrap" : "5.3.8",
+	  "coreutils" : "0.3.0",
+	  "tailwinds" : "4.0.0"
+  },
   "workspaces" : [
     "bin/",
     "node_modules/"
